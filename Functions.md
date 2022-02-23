@@ -1,0 +1,5 @@
+# Functions Example
+
+fn NAME() {
+
+}
