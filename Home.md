@@ -1,1 +1,1 @@
-Welcome to the Oreo-Lang wiki!
+Welcome to the Donut-Lang wiki!
